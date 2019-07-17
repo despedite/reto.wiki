@@ -33,3 +33,12 @@ Luego, envíe el comando **?setup ** en el servidor en el que lo añadió para p
 - crea emojis disponibles para todos (Corazón :plus: y Corazón roto :minus:)
 
 ¡Asegúrese de que el bot tenga los permisos adecuados y de que haya suficiente espacio para tres nuevos emoji personalizados en su servidor! Una vez que hayas terminado, puedes reaccionar a cualquier mensaje con cualquiera de los tres emojis compatibles y Rēto responderá al mensaje, actualizando la puntuación de la persona que comentó. Podés verificar tu karma con **?karma**, revisar el karma de otras personas con **?karma @{USUARIO}**, editar los emojis predeterminados con **?emoji edit** *nombre del emoji* y leer el resto de los comandos con **?help**.
+
+**Si quiere tener acceso al código** para crear tus propias modificaciones, esto es lo que necesitará para configurar Rēto en su propia máquina. Puede ejecutar esto en la ventana de comandos (WIN+R y "CMD" en Windows) siempre y cuando tenga Python instalado.
+
+- [discord.py](https://github.com/Rapptz/discord.py): py -3 -m pip install -U discord.py
+- [pyfiglet](https://github.com/pwaller/pyfiglet): pip install pyfiglet
+- [TinyDB](https://github.com/msiemens/tinydb): pip install tinydb
+- [aiofiles](https://github.com/Tinche/aiofiles): pip install aiofiles
+
+Asumiendo de que tiene [conocimiento de crear bots en Discord](https://booleanbite.com/web/creacion-de-bots-discord/), vaya a https://discordapp.com/developers/applications/me y cree una aplicación para su bot. Cree una cuenta de bot, copie el token y modifíquelo en la sección del principio de reto.py. ¡Ejecuta reto.py e invita al bot usando el enlace en la ventana de comandos! Rēto necesitará los siguientes permisos: &permissions=1342449744.
