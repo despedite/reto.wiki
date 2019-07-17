@@ -1,4 +1,4 @@
-Rēto es un sistema de votos similar a el de Reddit, para Discord! Cualquier usuario puede darle un "corazón" a un mensaje que le guste particularmente (o puede darle un "corazón roto" un mensaje que no disfruta) al reaccionar a dicho mensaje con :plus: o :minus: para agregar o restar a la puntuación de karma de un usuario. No solo eso, sino que los usuarios con el rol de "Curador" tienen acceso a un emoji especial, :10: , que otorgará al creador del mensaje original 10 puntos hacia su Karma, y enviará el mensaje a un canal "# best-of" para que todos lo vean. ¡Este bot es perfecto para los servidores personales y comunitarios que desean tener un sistema de puntuación alternativo al que se encuentra en otros bots de Discord, y quieren mostrar lo graciosa o interesante que es su comunidad!
+Rēto es un sistema de votos similar a el de Reddit, para Discord! Cualquier usuario puede darle un "corazón" a un mensaje que le guste particularmente (o puede darle un "corazón roto" un mensaje que no disfruta) al reaccionar a dicho mensaje con :plus: o :minus: para agregar o restar a la puntuación de karma de un usuario. No solo eso, sino que los usuarios con el rol de "Curador" tienen acceso a un emoji especial, :10: , que otorgará al creador del mensaje original 10 puntos hacia su Karma, y enviará el mensaje a un canal "#best-of" para que todos lo vean. ¡Este bot es perfecto para los servidores personales y comunitarios que desean tener un sistema de puntuación alternativo al que se encuentra en otros bots de Discord, y quieren mostrar lo graciosa o interesante que es su comunidad!
 
 ## ¿Qué es Discord?
 ### Una introduccion simple a la red social
@@ -16,6 +16,20 @@ En su forma más simple, Rēto planea convertir el sistema de Reddit de "upvotes
 
 Usuarios de Rēto que sean administradores de sus servidores de Discord también pueden usar un emoji exclusivo, :10:, que no solo otorgará 10 puntos a la cuenta del usuario que escribió el mensaje que les gustó, si no que también pondrá el mensaje enviado en un lugar especial donde van todos los mensajes con los que se reaccionó con :10:. Esto es útil para que la gente que maneja un servidor pueda mostrar su gusto a el mensaje de una persona y darles una especie de recompensa, haciendo que quieran seguir usando Discord.
 
-[!alt text](https://raw.githubusercontent.com/despediteerik/reto/master/2019-06-2821-12-43_Trim.gif)
+![alt text](https://raw.githubusercontent.com/despediteerik/reto/master/2019-06-2821-12-43_Trim.gif)
 
 Esto es la explicación más superficial, la puntuación de Karma de un usuario puede ser usada en un futuro para crear cosas como tiendas donde puedas comprar objetos especiales para vos, por ejemplo.
+
+## Instalación
+### Hosteado y usarlo online
+
+**Para usarlo sin instalar nada,** puede agregar Rēto a su servidor [haciendo clic en este enlace!] (https://discordapp.com/api/oauth2/authorize?client_id=591466921812164608&permissions=1342449744&scope=bot)
+Luego, envíe el comando **?setup ** en el servidor en el que lo añadió para preparar el bot para comenzar. Necesitará los permisos de "Administrar mensajes" para ejecutar este comando. El comando:
+
+- creará el rol de "Curadores".
+- te agregará a dicho rol
+- crea el canal #best-of ("los mejores de" en Inglés)
+- crea un emoji exclusivo para el rol "Curadores": la estrella (:10:)
+- crea emojis disponibles para todos (Corazón :plus: y Corazón roto :minus:)
+
+¡Asegúrese de que el bot tenga los permisos adecuados y de que haya suficiente espacio para tres nuevos emoji personalizados en su servidor! Una vez que hayas terminado, puedes reaccionar a cualquier mensaje con cualquiera de los tres emojis compatibles y Rēto responderá al mensaje, actualizando la puntuación de la persona que comentó. Podés verificar tu karma con **?karma**, revisar el karma de otras personas con **?karma @{USUARIO}**, editar los emojis predeterminados con **?emoji edit** *nombre del emoji* y leer el resto de los comandos con **?help**.
