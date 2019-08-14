@@ -3,6 +3,8 @@ Rēto es un sistema de votos similar a el de Reddit, para Discord! Cualquier usu
 ## ¿Qué es Discord?
 ### Una introduccion simple a la red social
 
+![discord](https://discordapp.com/assets/ba74954dde74ff40a32ff58069e78c36.png)
+
 En palabras sencillas, Discord es una aplicación de comunicación vía texto o voz. Es una mezcla de Skype y Whatsapp, con un enfoque en encontrar nuevas comunidades. Discord funciona con "servidores": son como grupos de Whatsapp en los cuales, en vez de sólo haber una ventana de chat, se dividen en canales. Cada canal es como una ventana de chat diferente - podés tener un canal para hablar de lo que sea (#general), un canal para leer las noticias del servidor (#noticias), otro para compartir fotos de comida (#comida_rica), y otro para exclusivamente escribir la letra H (#solo_letras_h).
 
 Esto es potenciado más porque cada servidor de Discord es como una pequeña red social: podés poner roles, para que algunos usuarios puedan hacer cosas que otros no, invitar a diferentes usuarios, crear emoticones/emoji personalizados a partir de imágenes, tener canales de voz para hablar como si fuese una llamada con amigos y compañeros, usar herramientas de moderación avanzadas, y agregar **bots** programados en otros lenguajes de programación que tienen un montón de usos: Rēto es uno de ellos.
