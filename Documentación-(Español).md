@@ -23,12 +23,18 @@ Karma es un concepto derivado de la red social Reddit. En Reddit, usuarios puede
 En su forma más simple, Rēto planea convertir el sistema de Reddit de "upvotes" y "downvotes" a Discord utilizando reacciones - personas pueden reaccionar con un emoji de :plus: para indicar que les gusta el comentario o con un emoji de :minus: para indicar que no les gustó el comentario. Esto va a sumar o restar la karma total de un usuario (la acumulacion de todos los puntos que recibió un usuario), la cual puede ser revisada escribiendo ?karma en el chat.
 
 ![Discordia](http://img.erikbianco.me/i/Roboto4.png)
+
 ![Discordia](http://img.erikbianco.me/i/Roboto5.png)
+
 ![Discordia](http://img.erikbianco.me/i/Roboto6.png)
 
 Usuarios de Rēto que sean administradores de sus servidores de Discord también pueden usar un emoji exclusivo, :10:, que no solo otorgará 10 puntos a la cuenta del usuario que escribió el mensaje que les gustó, si no que también pondrá el mensaje enviado en un lugar especial donde van todos los mensajes con los que se reaccionó con :10:. Esto es útil para que la gente que maneja un servidor pueda mostrar su gusto a el mensaje de una persona y darles una especie de recompensa, haciendo que quieran seguir usando Discord.
 
+En la siguiente imagen se muestran 3 comandos que sirven para ver el ranking de los usuarios del bot.
+  En orden, consulta individual, consulta interna(Dentro del servidor) y consulta mundial.
+
 ![Discordia](http://img.erikbianco.me/i/Roboto7.png)
+![Discordia](http://img.erikbianco.me/i/Roboto8.png)
 
 ![alt text](https://raw.githubusercontent.com/despediteerik/reto/master/2019-06-2821-12-43_Trim.gif)
 
