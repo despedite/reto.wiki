@@ -1,3 +1,5 @@
+![reto cover](https://raw.githubusercontent.com/despediteerik/reto/master/promo-reto.png)
+
 Rēto es un sistema de votos similar a el de Reddit, para Discord! Cualquier usuario puede darle un "corazón" a un mensaje que le guste particularmente (o puede darle un "corazón roto" un mensaje que no disfruta) al reaccionar a dicho mensaje con :plus: o :minus: para agregar o restar a la puntuación de karma de un usuario. No solo eso, sino que los usuarios con el rol de "Curador" tienen acceso a un emoji especial, :10: , que otorgará al creador del mensaje original 10 puntos hacia su Karma, y enviará el mensaje a un canal "#best-of" para que todos lo vean. ¡Este bot es perfecto para los servidores personales y comunitarios que desean tener un sistema de puntuación alternativo al que se encuentra en otros bots de Discord, y quieren mostrar lo graciosa o interesante que es su comunidad!
 
 ## ¿Qué es Discord?
