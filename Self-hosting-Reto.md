@@ -19,4 +19,8 @@ The bot won't run without a bit of fiddlin' around with its settings. In the jso
 - *botowner*: An array of the people that are the bot's developers. You should fill this out with [your user ID](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) to gain access to certain bot owner specific commands (and a badge on your ?profile).
 - *debug*: Boolean (True/False) that's useful if you wanna test certain commands alone. Its main use is letting you vote on your own posts. Make sure this is set as `"False"` when you're done coding.
 
-Finally, when you're done modifying the .json file, save it and rename it to `config.json`. Run the bot with `python reto.py` from your command line.
+Finally, when you're done modifying the .json file, save it and rename it to `config.json`. Run the bot with `python reto.py` from your command line - copy the invite link from the command line, invite the bot to your server, run the ?setup command and you're ready to go!
+
+### Help! I got a "READ THIS" warning asking me to "migrate my database"!
+
+[Read this wiki page on how to migrate to encrypted databases](https://github.com/despedite/reto/wiki/Migrating-databases). If this is your first time installing Reto, it's most likely a false-positive.
