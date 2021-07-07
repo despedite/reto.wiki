@@ -110,9 +110,6 @@ Reto is ran off of a cheap Linux VPS host over at [Vultr](https://www.vultr.com/
 ##### ♡ **How can I change the Activities?**
 Use `?activity` to see the list of activities, `?activity create "[text]"` to create a new one and `?activity delete [id]` to delete an existing one.
 
-##### ♡ **The ?activity command doesn't do anything!**
-This is a Discord limitation when you exceed the maximum length of an embed. Working on a hotfix.
-
 ##### ♡ **The activities flip intermittently!**
 Working on a hotfix.
 
