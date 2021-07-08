@@ -74,7 +74,8 @@ No, but it is in the works!
 # Privacy
 
 ##### ♡ **What data does Reto store about me?**
-Reto stores encrypted files that detail the posts you've made that have been voted at least once for 30 days, then deletes those logs forever. This helps enable post leaderboards.
+Reto stores encrypted files that detail the posts *(comments)* you've made that have been voted at least once for 30 days, then deletes those logs forever. This helps enable post leaderboards.
+**In more technical terms:** To manage your profile and keep track of your privacy settings, Reto stores your user ID and a list of the IDs of the servers both you and Reto are in indefinitely. To handle comment data, it stores the contents (embeds, attachments, text, if it is NSFW) of the comments that have been voted on, the message ID, server ID, your user ID and the ID of every person who's cast a vote on said post for 30 days, before its routinely deletion.
 
 ##### ♡ **I don't care about post leaderboards. Can I opt out of having my posts stored?**
 Yes! Enable Privacy Mode with `?privacy mode on` and none of the posts people vote you on will be stored on Reto's servers.
