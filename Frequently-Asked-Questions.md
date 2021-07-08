@@ -29,10 +29,7 @@ They're *fun!* And they incentivize community interactions, too. You can check o
 You can always do `?lb` to see the Karma leaderboards!
 
 ##### ♡ **No -- but that's limited to the top 10. I mean, *everyone*'s Karma.**
-~~That's `?lb all`!~~ EDIT: This appears to work a bit spottily. Huh. I'm planning on adding scrollable leaderboards in the future, though!
-
-##### ♡ **I'm trying to use `?plb`/`?gplb`, but it isn't working.**
-The post leaderboards currently don't seem to work, I'm afraid. It has to do with the rutinary deletion of the post database that's required for a Discord bot to be verified, or I believe that's the culprit. It's on my to-do list of updates!
+~~That's `?lb all`!~~ This command has been deprecated. Replacement coming soon.
 
 ##### ♡ **Can I give people Karma?**
 No. Karma is global (shared between multiple servers) - an admin decreasing someone's points like that would mean it would apply to every server they're in. If you self-host Reto, the `?rosebud` command will let you assing Karma to others.
@@ -100,6 +97,7 @@ Not... yet!
 
 ##### ♡ **How do you self-host Reto?**
 [Here's a handy guide to get you started!](https://github.com/despedite/reto/wiki/Self-hosting-Reto)
+*(Note: The guide doesn't include the new way of handling the config file introduced in v1.6a. Just run `python reto.py` and it'll ask you for your config settings there.)*
 
 ##### ♡ **I'm updating Reto from v1.5.2 *(or below)* and got a message asking me to "migrate databases". What gives?**
 Reto 1.6 and above uses encrypted .RETO files instead of plain .JSON to store its data. [Read more on how to migrate here.](https://github.com/despedite/reto/wiki/Migrating-databases)
