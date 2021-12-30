@@ -98,5 +98,14 @@ A link to the first embedded URL on the comment. (EG. an image, a file, etc)
 * **richembed** (Array)
 An array that includes the elements of an embed. (EG. an embed sent by a bot, the contents of a link, etc.)
 
-* **servers** (String)
-The Discord given ID of the server the comment was sent on.
+* **voters** (Array of Ints)
+An array of Discord IDs for the people who voted on the comment. Used to prevent multiple voting.
+
+* **stars** (String)
+The amount of Stars given to the comment.
+
+* **nsfw** (Boolean)
+Determines if the comment was sent on a NSFW channel.
+
+* **timestamp** (String)
+A timestamp of the comment's publication date.
