@@ -11,8 +11,6 @@ The amount of Karma an user holds.
 An array of Discord server IDs both an user and Reto are on.
 
 
-***
-
 ## srv.reto
 This file includes server-specific information. Most of it serves little purpose, and are remnants of cut features.
 
@@ -31,7 +29,6 @@ The name of the Star emoji. Goes unused - all entries are set to "10".
 * **global** (Boolean)
 Determines whether the server is Global - that being, if the posts that belong to it can be included in Global Post Leaderboards.
 
-***
 
 ## activity.reto
 This file includes the activities (Playing... statuses) that Reto flips through every 30 seconds. Each activity is stored as an individual element on the database.
@@ -39,14 +36,12 @@ This file includes the activities (Playing... statuses) that Reto flips through 
 * **activity** (String)
 An activity to flip through.
 
-***
 
 ## customprefix.reto
 This file includes the custom prefixes each server has.
 
 [WIP]
 
-***
 
 ## best.reto
 This file includes the name, ID and other info about the Best Of channel.
@@ -72,7 +67,6 @@ The message sent when a person reacts to a message with a :minus:, while the Not
 * **10Message** (String)
 The message sent when a person reacts to a message with a :star:, while the Notification is set to Message.
 
-***
 
 ## comments.reto
 This file includes any comment that has been reacted to at least once.
